@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura · car launcher</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; font-family: -apple-system, Roboto, "Segoe UI", sans-serif; color: #F3F6FB;
+         background: radial-gradient(ellipse at 50% 0%, #3a2414 0%, #120d0a 55%, #08080a 100%); display: flex; align-items: center; justify-content: center; }
+  main { width: min(680px, 92vw); padding: 40px 0; }
+  .brand { letter-spacing: .5em; font-size: 14px; color: #FF8A4C; font-weight: 600; }
+  h1 { font-size: clamp(40px, 8vw, 64px); font-weight: 300; margin: 8px 0 6px; }
+  p.lead { color: #C8D2E0; font-size: 18px; line-height: 1.5; margin: 0 0 28px; }
+  a.btn { display: block; text-align: center; text-decoration: none; background: #FF8A4C; color: #111; font-weight: 700; font-size: 22px;
+          padding: 22px; border-radius: 18px; }
+  a.btn small { display: block; font-weight: 500; font-size: 14px; margin-top: 4px; color: #3a1a08; }
+  .card { margin-top: 18px; padding: 18px 20px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.08); }
+  .card h2 { font-size: 17px; margin: 0 0 8px; }
+  .card p, .card li { color: #C8D2E0; font-size: 15px; line-height: 1.55; margin: 0; }
+  .card ol { margin: 0; padding-left: 20px; }
+  .card a { color: #FFB48A; }
+  footer { margin-top: 26px; color: #7d8796; font-size: 13px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">AURA</div>
+  <h1>Your car, your screen.</h1>
+  <p class="lead">A fast launcher for Android car screens. Studio car picture, offline Pakistan map, USB music and video players, rear camera, cruise card, prayer times and more. Works on Android 5 and up, even 1 GB units.</p>
+
+  <a class="btn" href="https://github.com/Lonewolf-Hamza/aura-content/releases/download/app/Aura.apk">Download Aura<small>Latest version · one file, everything inside</small></a>
+
+  <div class="card">
+    <h2>Install on the car screen</h2>
+    <ol>
+      <li>Open this page in the unit's Chrome and tap <b>Download Aura</b>.</li>
+      <li>Open the file. If Android asks, allow installs from Chrome.</li>
+      <li>Open Aura and follow the setup. Choose Aura as the Home app when asked.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Extras download inside Aura</h2>
+    <p>Maps, place search, more cars and apps come from <b>Aura Store</b> inside the app (Settings → Aura Store). Every file is checked before use.</p>
+  </div>
+
+  <div class="card">
+    <h2>CarPlay (optional)</h2>
+    <p>Aura's CarPlay button opens DiPlay, a separate app by its own makers: <a href="https://github.com/shihabal3amri/DiPlay/releases">official DiPlay releases</a>.</p>
+  </div>
+
+  <footer>Map data © OpenStreetMap contributors (ODbL). 3D car models by their Sketchfab authors (CC BY 4.0), credited inside the app. Trademarks belong to their owners.</footer>
+</main>
+</body>
+</html>
